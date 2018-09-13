@@ -10,11 +10,12 @@ $ git push origin master
 
 ## Nand2tetris 軟體安裝
 
-* Mac 版 -- 請參考 https://www.nand2tetris.org/copy-of-nestedcall-1
 * Windows 版 -- after downloading, put the downloaded zip file in an empty directory on your computer, and extract its contents as is, without changing the directories structure and names.
-* 軟體用法 -- 參考 https://www.nand2tetris.org/software
 
-Mac 版
+## 軟體用法
+
+* https://www.nand2tetris.org/software
+* Mac 版 -- 請參考 https://www.nand2tetris.org/copy-of-nestedcall-1
 
 下載 https://www.nand2tetris.org/software 中的
 
