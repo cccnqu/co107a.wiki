@@ -6,6 +6,8 @@
 
 本《計算機結構》課程以 Nand2tetris (Part I, 1-5 章) 為核心，透過硬體描述語言實作從基本邏輯閘到 CPU 的完整程序，動手設計一整台電腦的硬體結構，然後銜接《系統程式》的部分 (Nand2tetris Part II, 6-12 章)。
 
+很多優秀的業界工程師，都會回頭用 nand2tetris 這門課，來學習《電腦從硬體到軟體》究竟是如何設計出來的，以彌補在學校的時候，理論過多而實務不足的缺憾。
+
 ## 教材
 
 * 開放課程： [coursera:nand2tetris](https://www.coursera.org/course/nand2tetris1) 。
