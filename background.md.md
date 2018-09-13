@@ -32,3 +32,5 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.65-b01, mixed mode)
 csienqu-teacher:tools csienqu$ chmod 777 HardwareSimulator.sh
 csienqu-teacher:tools csienqu$ ./HardwareSimulator.sh
 ```
+
+後續的軟體使用請參考 [Hardware Simulator Tutorial](https://docs.wixstatic.com/ugd/44046b_bfd91435260748439493a60a8044ade6.pdf)
