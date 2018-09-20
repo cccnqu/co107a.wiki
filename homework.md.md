@@ -1,5 +1,10 @@
 # 習題作業
 
+附加習題
+
+1. 設計七段顯示器的一根亮棒之控制電路
+2. 證明迪摩根定律 2 式 not(a or b) = not(a) and not(b)
+
 提示： [計算機結構 (習題：Nand2tetris硬體部分) (SlideShare)](https://www.slideshare.net/ccckmit/nand2tetris-79925285)
 
 ## 第 1 週習題 (2017/09/14)
